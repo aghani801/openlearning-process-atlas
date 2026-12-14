@@ -1,0 +1,3 @@
+# Contributing
+
+Choose a real user problem from the [roadmap](docs/ROADMAP.md) or propose a reproducible issue. Discuss significant schema changes before implementation. Keep changes small and meaningful, not artificial commit inflation. Include synthetic fixtures, acceptance criteria, tests, documentation and accessibility considerations. Run npm test and npm run check. No client documents, real learner records, proprietary content, credentials or unauthorized vendor internals. Review dependency and permission changes. Contributions are MIT licensed unless explicitly agreed otherwise. The maintainer reviews changes; do not equate self-reported approval with independent validation.
