@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync,existsSync} from 'node:fs';
+const html=readFileSync('index.html','utf8'),app=readFileSync('app.mjs','utf8');
+test('every referenced UI control exists exactly once',()=>{const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length);for(const m of app.matchAll(/\$\('([^']+)'\)/g))assert.ok(ids.includes(m[1]),'Missing '+m[1]);for(const id of ['before','after','changed','locale','kind','search','paths','path-chain','plan','diff'])assert.ok(ids.includes(id))});
+test('every local page asset exists and no remote scripts',()=>{for(const m of html.matchAll(/(?:src|href)="([^"]+)"/g))if(!m[1].startsWith('#')&&!m[1].startsWith('https://'))assert.ok(existsSync(m[1]),m[1]);assert.ok(!/<script[^>]+https?:/i.test(html));assert.ok(html.includes("connect-src 'none'"))});
+test('all form labels target real controls',()=>{for(const m of html.matchAll(/for="([^"]+)"/g))assert.ok(html.includes('id="'+m[1]+'"'))});
