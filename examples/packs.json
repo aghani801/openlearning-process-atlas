@@ -1,0 +1,606 @@
+[
+  {
+    "id": "addie",
+    "title": "ADDIE",
+    "purpose": "Analyze, design, develop, implement and evaluate.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "addie-1",
+        "title": "Analyze performance and access needs",
+        "owner": "Designer",
+        "requires": [
+          "source"
+        ],
+        "gate": true,
+        "deliverable": "Needs report",
+        "days": 3
+      },
+      {
+        "id": "addie-2",
+        "title": "Map objectives to practice and assessment",
+        "owner": "Designer",
+        "requires": [
+          "addie-1"
+        ],
+        "gate": true,
+        "deliverable": "Design map",
+        "days": 4
+      },
+      {
+        "id": "addie-3",
+        "title": "Build and review prototype",
+        "owner": "Developer",
+        "requires": [
+          "addie-2"
+        ],
+        "gate": true,
+        "deliverable": "Approved prototype",
+        "days": 5
+      },
+      {
+        "id": "addie-4",
+        "title": "Pilot delivery and support",
+        "owner": "LMS lead",
+        "requires": [
+          "addie-3"
+        ],
+        "gate": true,
+        "deliverable": "Pilot record",
+        "days": 3
+      },
+      {
+        "id": "addie-5",
+        "title": "Review learning evidence and improvements",
+        "owner": "Evaluator",
+        "requires": [
+          "addie-4"
+        ],
+        "gate": false,
+        "deliverable": "Evaluation plan",
+        "days": 3
+      }
+    ],
+    "source": "https://docs.openedx.org/en/latest/educators/concepts/instructional_design/id_course_dev_process_overview.html"
+  },
+  {
+    "id": "backward",
+    "title": "Backward design",
+    "purpose": "Start with outcomes and acceptable evidence.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "backward-1",
+        "title": "Define observable outcomes",
+        "owner": "Designer",
+        "requires": [
+          "source"
+        ],
+        "gate": true,
+        "deliverable": "Outcome register",
+        "days": 2
+      },
+      {
+        "id": "backward-2",
+        "title": "Design assessment evidence",
+        "owner": "Assessment lead",
+        "requires": [
+          "backward-1"
+        ],
+        "gate": true,
+        "deliverable": "Assessment blueprint",
+        "days": 3
+      },
+      {
+        "id": "backward-3",
+        "title": "Select learning experiences",
+        "owner": "Designer",
+        "requires": [
+          "backward-2"
+        ],
+        "gate": false,
+        "deliverable": "Learning sequence",
+        "days": 3
+      }
+    ],
+    "source": "https://docs.openedx.org/en/latest/educators/concepts/instructional_design/id_instructional_design_overview.html"
+  },
+  {
+    "id": "iterative",
+    "title": "Iterative prototyping",
+    "purpose": "Use bounded feedback cycles.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "iterative-1",
+        "title": "Build representative prototype",
+        "owner": "Developer",
+        "requires": [
+          "source"
+        ],
+        "gate": false,
+        "deliverable": "Prototype",
+        "days": 3
+      },
+      {
+        "id": "iterative-2",
+        "title": "Observe users and capture feedback",
+        "owner": "Designer",
+        "requires": [
+          "iterative-1"
+        ],
+        "gate": true,
+        "deliverable": "Feedback register",
+        "days": 2
+      },
+      {
+        "id": "iterative-3",
+        "title": "Revise and verify prototype",
+        "owner": "Developer",
+        "requires": [
+          "iterative-2"
+        ],
+        "gate": true,
+        "deliverable": "Revised prototype",
+        "days": 3
+      }
+    ],
+    "source": "Original adaptable workflow; not a formal standard."
+  },
+  {
+    "id": "localization",
+    "title": "Localization-first",
+    "purpose": "Prepare source assets, translate, rebuild and review each locale.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "localization-1",
+        "title": "Inventory strings and media",
+        "owner": "Language lead",
+        "requires": [
+          "source"
+        ],
+        "gate": false,
+        "deliverable": "Localization inventory",
+        "days": 2
+      },
+      {
+        "id": "localization-2",
+        "title": "Approve terminology and locale brief",
+        "owner": "Local SME",
+        "requires": [
+          "localization-1"
+        ],
+        "gate": true,
+        "deliverable": "Glossary and locale brief",
+        "days": 2
+      },
+      {
+        "id": "localization-3",
+        "title": "Translate approved units",
+        "owner": "Translator",
+        "requires": [
+          "localization-2"
+        ],
+        "gate": false,
+        "deliverable": "Translation handoff",
+        "days": 5
+      },
+      {
+        "id": "localization-4",
+        "title": "Rebuild localized media and layouts",
+        "owner": "Developer",
+        "requires": [
+          "localization-3"
+        ],
+        "gate": false,
+        "deliverable": "Locale builds",
+        "days": 4
+      },
+      {
+        "id": "localization-5",
+        "title": "Review language, RTL and accessibility",
+        "owner": "Reviewer",
+        "requires": [
+          "localization-4"
+        ],
+        "gate": true,
+        "deliverable": "Locale QA record",
+        "days": 3
+      }
+    ],
+    "source": "https://docs.oasis-open.org/xliff/xliff-core/v2.1/xliff-core-v2.1.html"
+  },
+  {
+    "id": "accessibility",
+    "title": "Accessibility-first",
+    "purpose": "Plan inclusive interactions and conduct manual tests.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "accessibility-1",
+        "title": "Define accessibility requirements",
+        "owner": "Accessibility lead",
+        "requires": [
+          "source"
+        ],
+        "gate": true,
+        "deliverable": "Accessibility plan",
+        "days": 2
+      },
+      {
+        "id": "accessibility-2",
+        "title": "Review representative interactions",
+        "owner": "Accessibility lead",
+        "requires": [
+          "accessibility-1"
+        ],
+        "gate": true,
+        "deliverable": "Manual test evidence",
+        "days": 4
+      },
+      {
+        "id": "accessibility-3",
+        "title": "Retest corrected barriers",
+        "owner": "Developer",
+        "requires": [
+          "accessibility-2"
+        ],
+        "gate": true,
+        "deliverable": "Retest record",
+        "days": 3
+      }
+    ],
+    "source": "https://www.w3.org/TR/WCAG22/"
+  },
+  {
+    "id": "migration",
+    "title": "Platform migration",
+    "purpose": "Inventory capabilities and test target behavior.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "migration-1",
+        "title": "Map source and target capabilities",
+        "owner": "Developer",
+        "requires": [
+          "source"
+        ],
+        "gate": true,
+        "deliverable": "Gap register",
+        "days": 3
+      },
+      {
+        "id": "migration-2",
+        "title": "Rebuild representative content",
+        "owner": "Developer",
+        "requires": [
+          "migration-1"
+        ],
+        "gate": false,
+        "deliverable": "Target prototype",
+        "days": 5
+      },
+      {
+        "id": "migration-3",
+        "title": "Verify LMS tracking and learner experience",
+        "owner": "LMS lead",
+        "requires": [
+          "migration-2"
+        ],
+        "gate": true,
+        "deliverable": "Migration test record",
+        "days": 4
+      }
+    ],
+    "source": "Original adaptable workflow; not a formal standard."
+  },
+  {
+    "id": "regulatory",
+    "title": "Policy update",
+    "purpose": "Identify impacts and obtain refreshed approvals.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "regulatory-1",
+        "title": "Record changed source and effective date",
+        "owner": "SME",
+        "requires": [
+          "source"
+        ],
+        "gate": true,
+        "deliverable": "Change record",
+        "days": 1
+      },
+      {
+        "id": "regulatory-2",
+        "title": "Review graph impact and omissions",
+        "owner": "Project lead",
+        "requires": [
+          "regulatory-1"
+        ],
+        "gate": true,
+        "deliverable": "Impact register",
+        "days": 2
+      },
+      {
+        "id": "regulatory-3",
+        "title": "Assign and resolve affected artifacts",
+        "owner": "Developer",
+        "requires": [
+          "regulatory-2"
+        ],
+        "gate": false,
+        "deliverable": "Updated artifacts",
+        "days": 5
+      },
+      {
+        "id": "regulatory-4",
+        "title": "Review localized and release evidence",
+        "owner": "Reviewer",
+        "requires": [
+          "regulatory-3"
+        ],
+        "gate": true,
+        "deliverable": "Approval record",
+        "days": 3
+      }
+    ],
+    "source": "Original adaptable workflow; not a formal standard."
+  },
+  {
+    "id": "microlearning",
+    "title": "Microlearning conversion",
+    "purpose": "Preserve outcomes and essential context.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "microlearning-1",
+        "title": "Identify focused learning units",
+        "owner": "Designer",
+        "requires": [
+          "source"
+        ],
+        "gate": false,
+        "deliverable": "Unit map",
+        "days": 2
+      },
+      {
+        "id": "microlearning-2",
+        "title": "Design practice and feedback",
+        "owner": "Assessment lead",
+        "requires": [
+          "microlearning-1"
+        ],
+        "gate": false,
+        "deliverable": "Practice bank",
+        "days": 3
+      },
+      {
+        "id": "microlearning-3",
+        "title": "Review essential context and usability",
+        "owner": "SME",
+        "requires": [
+          "microlearning-2"
+        ],
+        "gate": true,
+        "deliverable": "Review record",
+        "days": 2
+      }
+    ],
+    "source": "Original adaptable workflow; not a formal standard."
+  },
+  {
+    "id": "maintenance",
+    "title": "Maintenance release",
+    "purpose": "Inspect prior release, prioritize updates and retest.",
+    "steps": [
+      {
+        "id": "intake",
+        "title": "Confirm scope and learner context",
+        "owner": "Project lead",
+        "requires": [],
+        "gate": true,
+        "deliverable": "Approved scope",
+        "days": 2
+      },
+      {
+        "id": "source",
+        "title": "Approve source evidence",
+        "owner": "SME",
+        "requires": [
+          "intake"
+        ],
+        "gate": true,
+        "deliverable": "Source register",
+        "days": 2
+      },
+      {
+        "id": "maintenance-1",
+        "title": "Review inventory and stakeholder feedback",
+        "owner": "Project lead",
+        "requires": [
+          "source"
+        ],
+        "gate": false,
+        "deliverable": "Maintenance register",
+        "days": 2
+      },
+      {
+        "id": "maintenance-2",
+        "title": "Resolve prioritized changes",
+        "owner": "Developer",
+        "requires": [
+          "maintenance-1"
+        ],
+        "gate": false,
+        "deliverable": "Change evidence",
+        "days": 4
+      },
+      {
+        "id": "maintenance-3",
+        "title": "Retest affected artifacts and approve",
+        "owner": "Reviewer",
+        "requires": [
+          "maintenance-2"
+        ],
+        "gate": true,
+        "deliverable": "Release decision",
+        "days": 3
+      }
+    ],
+    "source": "Original adaptable workflow; not a formal standard."
+  }
+]

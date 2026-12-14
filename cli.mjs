@@ -1,0 +1,2 @@
+import {run,parse,LIMIT} from './engine/core.mjs';
+try{if(process.argv.length!==3)throw Error('Usage: node cli.mjs validate|impact|compare|plan < input.json');let size=0;const chunks=[];for await(const b of process.stdin){size+=b.length;if(size>LIMIT)throw Error('Input exceeds 1 MiB');chunks.push(b)}const s=new TextDecoder('utf-8',{fatal:true}).decode(Buffer.concat(chunks));console.log(JSON.stringify(run(process.argv[2],parse(s)),null,2))}catch(e){console.error('Atlas: '+e.message);process.exitCode=1}

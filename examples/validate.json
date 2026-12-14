@@ -1,0 +1,520 @@
+{
+  "project": {
+    "schema": "atlas.project/v1",
+    "title": "Fictional workplace reporting course",
+    "revision": "1",
+    "nodes": [
+      {
+        "id": "policy",
+        "kind": "source",
+        "title": "Fictional reporting procedure",
+        "revision": "1",
+        "owner": "SME"
+      },
+      {
+        "id": "objective",
+        "kind": "objective",
+        "title": "Choose the reporting channel",
+        "revision": "1",
+        "owner": "Designer"
+      },
+      {
+        "id": "lesson",
+        "kind": "lesson",
+        "title": "Reporting a suspicious message",
+        "revision": "1",
+        "owner": "Designer"
+      },
+      {
+        "id": "question",
+        "kind": "assessment",
+        "title": "Choose an appropriate action",
+        "revision": "1",
+        "owner": "Assessment lead"
+      },
+      {
+        "id": "script",
+        "kind": "string",
+        "title": "Narration script",
+        "revision": "1",
+        "owner": "Writer"
+      },
+      {
+        "id": "glossary",
+        "kind": "glossary",
+        "title": "Reporting terminology",
+        "revision": "1",
+        "owner": "Language lead"
+      },
+      {
+        "id": "graphic",
+        "kind": "graphic",
+        "title": "Reporting screen illustration",
+        "revision": "1",
+        "owner": "Media lead"
+      },
+      {
+        "id": "unrelated",
+        "kind": "lesson",
+        "title": "Account password basics",
+        "revision": "1",
+        "owner": "Designer"
+      },
+      {
+        "id": "translation.fr-FR",
+        "kind": "translation",
+        "title": "Localized script",
+        "revision": "1",
+        "owner": "Translator",
+        "locale": "fr-FR",
+        "direction": "ltr"
+      },
+      {
+        "id": "audio.fr-FR",
+        "kind": "audio",
+        "title": "Localized narration",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "fr-FR",
+        "direction": "ltr"
+      },
+      {
+        "id": "caption.fr-FR",
+        "kind": "caption",
+        "title": "Localized captions",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "fr-FR",
+        "direction": "ltr"
+      },
+      {
+        "id": "image.fr-FR",
+        "kind": "graphic",
+        "title": "Localized screenshot",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "fr-FR",
+        "direction": "ltr"
+      },
+      {
+        "id": "context.fr-FR",
+        "kind": "context",
+        "title": "Local reporting example",
+        "revision": "1",
+        "owner": "Local SME",
+        "locale": "fr-FR",
+        "direction": "ltr"
+      },
+      {
+        "id": "build.fr-FR",
+        "kind": "build",
+        "title": "Course build",
+        "revision": "1",
+        "owner": "Developer",
+        "locale": "fr-FR",
+        "direction": "ltr",
+        "platform": "Storyline"
+      },
+      {
+        "id": "package.fr-FR",
+        "kind": "package",
+        "title": "SCORM release candidate",
+        "revision": "1",
+        "owner": "LMS lead",
+        "locale": "fr-FR",
+        "direction": "ltr"
+      },
+      {
+        "id": "approval.fr-FR",
+        "kind": "approval",
+        "title": "Locale release approval",
+        "revision": "1",
+        "owner": "Reviewer",
+        "locale": "fr-FR",
+        "direction": "ltr"
+      },
+      {
+        "id": "translation.ar-SA",
+        "kind": "translation",
+        "title": "Localized script",
+        "revision": "1",
+        "owner": "Translator",
+        "locale": "ar-SA",
+        "direction": "rtl"
+      },
+      {
+        "id": "audio.ar-SA",
+        "kind": "audio",
+        "title": "Localized narration",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "ar-SA",
+        "direction": "rtl"
+      },
+      {
+        "id": "caption.ar-SA",
+        "kind": "caption",
+        "title": "Localized captions",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "ar-SA",
+        "direction": "rtl"
+      },
+      {
+        "id": "image.ar-SA",
+        "kind": "graphic",
+        "title": "Localized screenshot",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "ar-SA",
+        "direction": "rtl"
+      },
+      {
+        "id": "context.ar-SA",
+        "kind": "context",
+        "title": "Local reporting example",
+        "revision": "1",
+        "owner": "Local SME",
+        "locale": "ar-SA",
+        "direction": "rtl"
+      },
+      {
+        "id": "build.ar-SA",
+        "kind": "build",
+        "title": "Course build",
+        "revision": "1",
+        "owner": "Developer",
+        "locale": "ar-SA",
+        "direction": "rtl",
+        "platform": "Storyline"
+      },
+      {
+        "id": "package.ar-SA",
+        "kind": "package",
+        "title": "SCORM release candidate",
+        "revision": "1",
+        "owner": "LMS lead",
+        "locale": "ar-SA",
+        "direction": "rtl"
+      },
+      {
+        "id": "approval.ar-SA",
+        "kind": "approval",
+        "title": "Locale release approval",
+        "revision": "1",
+        "owner": "Reviewer",
+        "locale": "ar-SA",
+        "direction": "rtl"
+      },
+      {
+        "id": "translation.es-MX",
+        "kind": "translation",
+        "title": "Localized script",
+        "revision": "1",
+        "owner": "Translator",
+        "locale": "es-MX",
+        "direction": "ltr"
+      },
+      {
+        "id": "audio.es-MX",
+        "kind": "audio",
+        "title": "Localized narration",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "es-MX",
+        "direction": "ltr"
+      },
+      {
+        "id": "caption.es-MX",
+        "kind": "caption",
+        "title": "Localized captions",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "es-MX",
+        "direction": "ltr"
+      },
+      {
+        "id": "image.es-MX",
+        "kind": "graphic",
+        "title": "Localized screenshot",
+        "revision": "1",
+        "owner": "Media lead",
+        "locale": "es-MX",
+        "direction": "ltr"
+      },
+      {
+        "id": "context.es-MX",
+        "kind": "context",
+        "title": "Local reporting example",
+        "revision": "1",
+        "owner": "Local SME",
+        "locale": "es-MX",
+        "direction": "ltr"
+      },
+      {
+        "id": "build.es-MX",
+        "kind": "build",
+        "title": "Course build",
+        "revision": "1",
+        "owner": "Developer",
+        "locale": "es-MX",
+        "direction": "ltr",
+        "platform": "Storyline"
+      },
+      {
+        "id": "package.es-MX",
+        "kind": "package",
+        "title": "SCORM release candidate",
+        "revision": "1",
+        "owner": "LMS lead",
+        "locale": "es-MX",
+        "direction": "ltr"
+      },
+      {
+        "id": "approval.es-MX",
+        "kind": "approval",
+        "title": "Locale release approval",
+        "revision": "1",
+        "owner": "Reviewer",
+        "locale": "es-MX",
+        "direction": "ltr"
+      }
+    ],
+    "edges": [
+      {
+        "from": "objective",
+        "to": "policy",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "lesson",
+        "to": "objective",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "question",
+        "to": "objective",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "script",
+        "to": "lesson",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "script",
+        "to": "glossary",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "graphic",
+        "to": "policy",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "translation.fr-FR",
+        "to": "script",
+        "relation": "translated-from",
+        "provenance": "declared"
+      },
+      {
+        "from": "audio.fr-FR",
+        "to": "translation.fr-FR",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "caption.fr-FR",
+        "to": "audio.fr-FR",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "image.fr-FR",
+        "to": "graphic",
+        "relation": "localized-from",
+        "provenance": "declared"
+      },
+      {
+        "from": "context.fr-FR",
+        "to": "policy",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.fr-FR",
+        "to": "caption.fr-FR",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.fr-FR",
+        "to": "image.fr-FR",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.fr-FR",
+        "to": "context.fr-FR",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.fr-FR",
+        "to": "question",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "package.fr-FR",
+        "to": "build.fr-FR",
+        "relation": "packages",
+        "provenance": "declared"
+      },
+      {
+        "from": "approval.fr-FR",
+        "to": "package.fr-FR",
+        "relation": "reviews",
+        "provenance": "declared"
+      },
+      {
+        "from": "translation.ar-SA",
+        "to": "script",
+        "relation": "translated-from",
+        "provenance": "declared"
+      },
+      {
+        "from": "audio.ar-SA",
+        "to": "translation.ar-SA",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "caption.ar-SA",
+        "to": "audio.ar-SA",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "image.ar-SA",
+        "to": "graphic",
+        "relation": "localized-from",
+        "provenance": "declared"
+      },
+      {
+        "from": "context.ar-SA",
+        "to": "policy",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.ar-SA",
+        "to": "caption.ar-SA",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.ar-SA",
+        "to": "image.ar-SA",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.ar-SA",
+        "to": "context.ar-SA",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.ar-SA",
+        "to": "question",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "package.ar-SA",
+        "to": "build.ar-SA",
+        "relation": "packages",
+        "provenance": "declared"
+      },
+      {
+        "from": "approval.ar-SA",
+        "to": "package.ar-SA",
+        "relation": "reviews",
+        "provenance": "declared"
+      },
+      {
+        "from": "translation.es-MX",
+        "to": "script",
+        "relation": "translated-from",
+        "provenance": "declared"
+      },
+      {
+        "from": "audio.es-MX",
+        "to": "translation.es-MX",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "caption.es-MX",
+        "to": "audio.es-MX",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "image.es-MX",
+        "to": "graphic",
+        "relation": "localized-from",
+        "provenance": "declared"
+      },
+      {
+        "from": "context.es-MX",
+        "to": "policy",
+        "relation": "depends-on",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.es-MX",
+        "to": "caption.es-MX",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.es-MX",
+        "to": "image.es-MX",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.es-MX",
+        "to": "context.es-MX",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "build.es-MX",
+        "to": "question",
+        "relation": "uses",
+        "provenance": "declared"
+      },
+      {
+        "from": "package.es-MX",
+        "to": "build.es-MX",
+        "relation": "packages",
+        "provenance": "declared"
+      },
+      {
+        "from": "approval.es-MX",
+        "to": "package.es-MX",
+        "relation": "reviews",
+        "provenance": "declared"
+      }
+    ]
+  }
+}
